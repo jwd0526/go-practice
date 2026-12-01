@@ -1,59 +1,64 @@
-Listing Changes - 2026-11-28 19:03:05
+Listing Changes - 2026-12-01 00:12:33
 =====================================
 
-NEW LISTINGS (27):
+NEW LISTINGS (28):
 -------------------
+1. 2023 MAZDA MAZDA3 Select | $19,590 | 64,196 mi. | Winder, GA | (19 mi. from 30605)
+2. 2021 Mazda Mazda3 FWD w/Select Package | $16,499 | 69,295 mi. | Marietta, GA | (66 mi. from 30605)
+3. 2022 Mazda Mazda3 FWD | $19,892 | 60,486 mi. | Columbus, OH | (417 mi. from 30605)
+4. 2021 Mazda Mazda3 FWD w/Preferred Package | $19,728 | 61,150 mi. | Fairfax, VA | (479 mi. from 30605)
+5. 2024 Mazda Mazda3 FWD w/Preferred Package | $19,515 | 52,473 mi. | Lake City, FL | (264 mi. from 30605)
+6. 2025 Mazda Mazda3 FWD w/Select Package | $19,777 | 52,857 mi. | Columbia, MS | (418 mi. from 30605)
+7. 2025 Mazda Mazda3 FWD w/Preferred Package | $19,995 | 29,166 mi. | Woodbridge, VA | (470 mi. from 30605)
+8. 2023 Mazda Mazda3 FWD w/Preferred Package | $19,950 | 45,923 mi. | Temple Hills, MD | (491 mi. from 30605)
+9. 2024 Mazda Mazda3 FWD w/Select Package | $19,232 | 54,818 mi. | St Albans, WV | (318 mi. from 30605)
+10. 2022 Mazda Mazda3 FWD w/Select Package | $16,866 | 58,865 mi. | Indianapolis, IN | (430 mi. from 30605)
+11. 2022 Mazda Mazda3 FWD w/Preferred Package | $15,634 | 10,659 mi. | Waldorf, MD | (485 mi. from 30605)
+12. 2024 Mazda MAZDA3 2.5 S Select Sport | $18,938 | 49,836 mi. | Buford, GA | (35 mi. from 30605)
+13. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,150 | 49,851 mi. | Buford, GA | (35 mi. from 30605)
+14. 2021 Mazda MAZDA3 2.5 Turbo Sedan | $19,598 | 55,560 mi. | Lawrenceville, GA | (34 mi. from 30605)
+15. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,098 | 52,660 mi. | Morrow, GA | (61 mi. from 30605)
+16. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,898 | 57,887 mi. | Roswell, GA | (55 mi. from 30605)
+17. 2022 Mazda MAZDA3 Preferred Sedan | $18,426 | 65,840 mi. | Tampa, FL | (416 mi. from 30605)
+18. 2021 Mazda MAZDA3 Premium Hatchback | $19,438 | 69,044 mi. | Akron, OH | (497 mi. from 30605)
+19. 2021 Mazda MAZDA3 2.5 S Sedan | $16,443 | 67,817 mi. | Columbus, OH | (413 mi. from 30605)
+20. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,300 | 54,627 mi. | Rockville, MD | (496 mi. from 30605)
+21. 2022 Mazda MAZDA3 Preferred Sedan | $18,500 | 27,332 mi. | Clearwater, FL | (420 mi. from 30605)
+22. 2025 Mazda MAZDA3 2.5 S Sedan | $19,785 | 14,889 mi. | Murrieta, CA | 
+23. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,998 | 53,374 mi. | Plano, TX | 
+24. 2022 Mazda MAZDA3 Premium Plus Hatchback | $18,735 | 22,624 mi. | Lindon, UT | 
+25. 2022 Mazda MAZDA3 Select Hatchback | $19,693 | 58,770 mi. | Las Vegas, NV | 
+26. 2021 Mazda MAZDA3 Select Sedan | $17,298 | 43,331 mi. | Augusta, KS | 
+27. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,848 | 42,583 mi. | Minneapolis, MN | 
+28. 2023 Mazda MAZDA3 2.5 S Select Hatchback | $18,100 | 30,002 mi. | Las Vegas, NV | 
+
+REMOVED LISTINGS (28):
+---------------------
 1. 2021 MAZDA MAZDA3 Select | $18,290 | 72,985 mi. | Concord, NC | (188 mi. from 30605)
 2. 2021 Mazda Mazda3 2.5 Turbo AWD | $18,999 | 55,560 mi. | Lawrenceville, GA | (34 mi. from 30605)
-3. 2024 Mazda Mazda3 FWD w/Preferred Package | $19,445 | 57,312 mi. | Mobile, AL | (353 mi. from 30605)
-4. 2021 Mazda Mazda3 FWD w/Select Package | $16,290 | 71,312 mi. | Murfreesboro, TN | (215 mi. from 30605)
-5. 2022 Mazda Mazda3 FWD w/Preferred Package | $18,500 | 27,332 mi. | Clearwater, FL | (415 mi. from 30605)
-6. 2022 Mazda Mazda3 FWD w/Select Package | $19,394 | 48,835 mi. | Manassas, VA | (466 mi. from 30605)
-7. 2024 Mazda Mazda3 2.5 S Select Sport | $18,749 | 53,620 mi. | Orlando, FL | (395 mi. from 30605)
-8. 2022 Mazda Mazda3 FWD | $18,389 | 43,963 mi. | Murray, KY | (333 mi. from 30605)
-9. 2024 Mazda Mazda3 2.5 S Select Sport | $19,976 | 60,045 mi. | Hampton, VA | (453 mi. from 30605)
-10. 2022 Mazda Mazda3 AWD w/Preferred Package | $11,999 | 52,319 mi. | Bedford, VA | (318 mi. from 30605)
-11. 2024 Mazda MAZDA3 2.5 S Select Sport | $17,903 | 31,934 mi. | Duluth, GA | (41 mi. from 30605)
-12. 2022 Mazda MAZDA3 Select Sedan | $18,499 | 56,387 mi. | Woodstock, GA | (69 mi. from 30605)
-13. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,902 | 53,687 mi. | Orlando, FL | (399 mi. from 30605)
-14. 2022 Mazda MAZDA3 Preferred Sedan | $17,495 | 66,940 mi. | Virginia Beach, VA | (455 mi. from 30605)
-15. 2022 Mazda MAZDA3 2.0 Sedan | $17,894 | 46,603 mi. | Smyrna, TN | (226 mi. from 30605)
+3. 2022 Mazda Mazda3 FWD w/Preferred Package | $18,500 | 27,332 mi. | Clearwater, FL | (415 mi. from 30605)
+4. 2022 Mazda Mazda3 FWD w/Select Package | $19,394 | 48,835 mi. | Manassas, VA | (466 mi. from 30605)
+5. 2024 Mazda Mazda3 2.5 S Select Sport | $18,749 | 53,620 mi. | Orlando, FL | (395 mi. from 30605)
+6. 2022 Mazda Mazda3 FWD | $18,389 | 43,963 mi. | Murray, KY | (333 mi. from 30605)
+7. 2024 Mazda Mazda3 2.5 S Select Sport | $18,658 | 51,553 mi. | Venice, FL | (477 mi. from 30605)
+8. 2021 Mazda Mazda3 FWD w/Premium Package | $17,988 | 61,310 mi. | Daytona Beach, FL | (357 mi. from 30605)
+9. 2022 Mazda Mazda3 FWD w/Preferred Package | $18,446 | 28,206 mi. | Chantilly, VA | (476 mi. from 30605)
+10. 2024 Mazda Mazda3 2.5 S Select Sport | $19,976 | 60,045 mi. | Hampton, VA | (453 mi. from 30605)
+11. 2022 Mazda Mazda3 AWD w/Preferred Package | $11,999 | 52,319 mi. | Bedford, VA | (318 mi. from 30605)
+12. 2025 Mazda MAZDA3 2.5 S Select Sport | $19,398 | 59,344 mi. | Duluth, GA | (42 mi. from 30605)
+13. 2021 Mazda MAZDA3 2.0 Sedan | $15,596 | 74,937 mi. | Kennesaw, GA | (68 mi. from 30605)
+14. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,898 | 57,145 mi. | Roswell, GA | (55 mi. from 30605)
+15. 2021 Mazda MAZDA3 Select Sedan | $17,298 | 69,295 mi. | Marietta, GA | (64 mi. from 30605)
 16. 2022 Mazda MAZDA3 Select Sedan | $18,697 | 70,912 mi. | Clarksville, TN | (286 mi. from 30605)
 17. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,989 | 53,526 mi. | Birmingham, AL | (200 mi. from 30605)
-18. 2022 Mazda MAZDA3 Select Sedan | $19,249 | 49,766 mi. | Greensboro, NC | (246 mi. from 30605)
-19. 2021 Mazda MAZDA3 Select Sedan | $18,998 | 48,706 mi. | Gastonia, NC | (157 mi. from 30605)
-20. 2021 Mazda MAZDA3 Premium Sedan | $18,995 | 51,974 mi. | Indianapolis, IN | (436 mi. from 30605)
-21. 2021 MAZDA MAZDA3 Select | $19,990 | 43,373 mi. | Akron, NY | 
-22. 2025 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,724 | 51,851 mi. | San Antonio, TX | 
-23. 2024 Mazda MAZDA3 2.5 S Select Sport | $18,619 | 48,799 mi. | Vista, CA | 
-24. 2023 Mazda Mazda3 2.5 S Select Package | $18,100 | 29,981 mi. | Las Vegas, NV | 
-25. 2025 Mazda MAZDA3 2.5 S Select Sport | $19,222 | 42,398 mi. | Stafford, TX | 
+18. 2025 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,796 | 51,951 mi. | Huntersville, NC | (176 mi. from 30605)
+19. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,800 | 54,627 mi. | Rockville, MD | (496 mi. from 30605)
+20. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,623 | 51,769 mi. | Groveport, OH | (412 mi. from 30605)
+21. 2024 Mazda MAZDA3 2.5 S Select Sport | $18,598 | 57,730 mi. | Charleston, SC | (205 mi. from 30605)
+22. 2023 Mazda Mazda3 2.5 S Select Package | $18,100 | 29,981 mi. | Las Vegas, NV | 
+23. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,998 | 57,025 mi. | Baton Rouge, LA | 
+24. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,499 | 42,748 mi. | Santa Clara, CA | 
+25. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,621 | 44,998 mi. | Victorville, CA | 
 26. 2024 Mazda MAZDA3 2.5 S Preferred Hatchback | $19,800 | 55,830 mi. | Frederick, MD | 
-27. 2023 Mazda Mazda3 2.5 S Select | $16,581 | 60,030 mi. | Euless, TX | 
-
-REMOVED LISTINGS (24):
----------------------
-1. 2021 MAZDA MAZDA3 Select | $18,590 | 72,985 mi. | Concord, NC | (188 mi. from 30605)
-2. 2022 Mazda Mazda3 FWD w/Select Package | $18,499 | 56,387 mi. | Woodstock, GA | (65 mi. from 30605)
-3. 2024 Mazda Mazda3 2.5 S Select Sport | $19,989 | 53,526 mi. | Birmingham, AL | (198 mi. from 30605)
-4. 2021 Mazda Mazda3 AWD w/Premium Package | $19,234 | 51,974 mi. | Indianapolis, IN | (430 mi. from 30605)
-5. 2024 Mazda Mazda3 2.5 S Select Sport | $18,950 | 41,622 mi. | Johnson City, TN | (174 mi. from 30605)
-6. 2023 Mazda Mazda3 FWD w/Preferred Package | $18,768 | 63,372 mi. | Florence, SC | (207 mi. from 30605)
-7. 2022 Mazda Mazda3 FWD w/Select Package | $16,866 | 58,865 mi. | Indianapolis, IN | (430 mi. from 30605)
-8. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,499 | 54,000 mi. | Snellville, GA | (37 mi. from 30605)
-9. 2021 Mazda MAZDA3 2.5 Turbo Sedan | $19,598 | 55,560 mi. | Lawrenceville, GA | (34 mi. from 30605)
-10. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,098 | 52,660 mi. | Morrow, GA | (61 mi. from 30605)
-11. 2022 Mazda MAZDA3 Select Sedan | $18,697 | 70,000 mi. | Clarksville, TN | (286 mi. from 30605)
-12. 2022 Mazda MAZDA3 Select Sedan | $19,249 | 49,752 mi. | Greensboro, NC | (246 mi. from 30605)
-13. 2021 Mazda MAZDA3 Select Sedan | $19,998 | 48,706 mi. | Gastonia, NC | (157 mi. from 30605)
-14. 2021 Mazda MAZDA3 Select Hatchback | $16,290 | 71,312 mi. | Murfreesboro, TN | (216 mi. from 30605)
-15. 2022 Mazda MAZDA3 Preferred Sedan | $18,500 | 27,332 mi. | Clearwater, FL | (420 mi. from 30605)
-16. 2022 Mazda MAZDA3 Select Hatchback | $19,394 | 48,835 mi. | Manassas, VA | (470 mi. from 30605)
-17. 2024 Mazda MAZDA3 2.5 S Preferred Sedan | $18,602 | 57,854 mi. | Sanford, FL | (375 mi. from 30605)
-18. 2025 Mazda MAZDA3 2.5 S Select Sport | $19,222 | 42,295 mi. | Stafford, TX | 
-19. 2023 Mazda Mazda3 2.5 S Select | $17,981 | 61,333 mi. | Euless, TX | 
-20. 2022 Mazda MAZDA3 Premium Hatchback | $19,800 | 20,887 mi. | Draper, UT | 
-21. 2021 Mazda Mazda3 FWD w/Select Package | $17,224 | 46,926 mi. | Webster, TX | 
-22. 2021 Mazda MAZDA3 2.0 Sedan | $18,584 | 37,678 mi. | Pueblo, CO | 
-23. 2025 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,898 | 54,608 mi. | St Charles, MO | 
-24. 2024 Mazda MAZDA3 2.5 S Select Sport | $18,619 | 48,636 mi. | Culver City, CA | 
+27. 2023 Mazda MAZDA3 2.5 S Carbon Edition Sedan | $15,150 | 39,133 mi. | Omaha, NE | 
+28. 2023 Mazda Mazda3 2.5 S Select | $16,581 | 60,030 mi. | Euless, TX | 
