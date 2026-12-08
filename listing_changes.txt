@@ -1,42 +1,29 @@
-Listing Changes - 2026-12-08 00:40:06
+Listing Changes - 2026-12-08 22:31:25
 =====================================
 
-NEW LISTINGS (16):
+NEW LISTINGS (10):
 -------------------
-1. 2024 Mazda Mazda3 FWD w/Select Package | $17,519 | 57,982 mi. | Athens, GA | (71 mi. from 30605)
-2. 2021 Mazda Mazda3 FWD w/Premium Package | $16,116 | 75,000 mi. | New Port Richey, FL | (418 mi. from 30605)
+1. 2024 Mazda Mazda3 2.5 S Select Sport | $19,664 | 65,128 mi. | Macon, GA | (417 mi. from 30605)
+2. 2023 Mazda Mazda3 2.5 Turbo AWD | $19,450 | 42,604 mi. | Columbus, OH | (397 mi. from 30605)
+3. 2024 Mazda Mazda3 FWD w/Preferred Package | $19,445 | 57,312 mi. | Mobile, AL | (478 mi. from 30605)
+4. 2025 Mazda Mazda3 FWD w/Select Package | $17,999 | 11,441 mi. | Port St. Lucie, FL | (301 mi. from 30605)
+5. 2024 Mazda Mazda3 2.5 S Select Sport | $19,363 | 56,234 mi. | Cincinnati, OH | (402 mi. from 30605)
+6. 2025 Mazda Mazda3 FWD w/Preferred Package | $19,985 | 43,319 mi. | Wesley Chapel, FL | (352 mi. from 30605)
+7. 2022 Mazda MAZDA3 Preferred Sedan | $18,426 | 65,840 mi. | Tampa, FL | (497 mi. from 30605)
+8. 2021 Mazda MAZDA3 Premium Sedan | $18,995 | 51,974 mi. | Indianapolis, IN | 
+9. 2023 Mazda Mazda3 FWD w/Preferred Package | $19,999 | 73,789 mi. | San Rafael, CA | 
+10. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,499 | 42,753 mi. | Redwood City, CA | 
+
+REMOVED LISTINGS (11):
+---------------------
+1. 2021 MAZDA MAZDA3 Select | $19,990 | 43,956 mi. | Haines City, FL | (418 mi. from 30605)
+2. 2021 MAZDA MAZDA3 Select | $19,990 | 50,332 mi. | Concord, NC | (188 mi. from 30605)
 3. 2022 Mazda Mazda3 FWD w/Preferred Package | $18,426 | 65,840 mi. | Tampa, FL | (478 mi. from 30605)
 4. 2024 Mazda Mazda3 2.5 S Select Sport | $18,107 | 64,811 mi. | Orlando, FL | (352 mi. from 30605)
 5. 2024 Mazda Mazda3 FWD w/Select Package | $18,396 | 52,934 mi. | Roanoke, VA | (236 mi. from 30605)
 6. 2024 Mazda Mazda3 2.5 S Select Sport | $18,250 | 62,224 mi. | Scottsburg, IN | (131 mi. from 30605)
-7. 2024 Mazda Mazda3 FWD w/Select Package | $19,967 | 46,562 mi. | Chattanooga, TN | (127 mi. from 30605)
-8. 2025 Mazda Mazda3 2.5 S Select Sport | $19,691 | 46,438 mi. | Irmo, SC | (395 mi. from 30605)
-9. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,364 | 47,984 mi. | Athens, GA | (36 mi. from 30605)
-10. 2024 Mazda MAZDA3 2.5 S Preferred Sedan | $19,440 | 57,312 mi. | Mobile, AL | (419 mi. from 30605)
-11. 2021 Mazda MAZDA3 2.5 S Hatchback | $19,392 | 43,882 mi. | Franklin, TN | (363 mi. from 30605)
-12. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,868 | 47,315 mi. | Spartanburg, SC | (500 mi. from 30605)
-13. 2025 Mazda MAZDA3 2.5 S Select Sport | $18,598 | 61,272 mi. | Raleigh, NC | (496 mi. from 30605)
-14. 2024 Mazda MAZDA3 2.5 S Select Sport | $19,300 | 54,627 mi. | Rockville, MD | (387 mi. from 30605)
-15. 2023 Mazda MAZDA3 2.5 S Select Sedan | $17,794 | 67,958 mi. | Madison, NC | 
-16. 2022 MAZDA MAZDA3 2.5 S | $19,990 | 50,149 mi. | Fort Worth, TX | 
-
-REMOVED LISTINGS (18):
----------------------
-1. 2021 MAZDA MAZDA3 Select | $17,990 | 72,985 mi. | Concord, NC | (188 mi. from 30605)
-2. 2024 Mazda Mazda3 FWD w/Select Package | $19,364 | 47,984 mi. | Athens, GA | (71 mi. from 30605)
-3. 2021 Mazda Mazda3 FWD w/Premium Package | $18,035 | 75,000 mi. | New Port Richey, FL | (353 mi. from 30605)
-4. 2024 Mazda Mazda3 FWD w/Preferred Package | $19,445 | 57,312 mi. | Mobile, AL | (478 mi. from 30605)
-5. 2024 Mazda Mazda3 FWD w/Select Package | $19,300 | 54,627 mi. | Rockville, MD | (415 mi. from 30605)
-6. 2024 Mazda Mazda3 2.5 S Select Sport | $17,826 | 55,072 mi. | Rock Hill, SC | (301 mi. from 30605)
-7. 2024 Mazda Mazda3 FWD w/Preferred Package | $19,400 | 52,473 mi. | Lake City, FL | (236 mi. from 30605)
-8. 2024 Mazda Mazda3 FWD w/Select Package | $18,751 | 54,818 mi. | St Albans, WV | (395 mi. from 30605)
-9. 2022 Mazda Mazda3 AWD w/Preferred Package | $11,999 | 52,319 mi. | Bedford, VA | (485 mi. from 30605)
-10. 2022 Mazda Mazda3 FWD w/Preferred Package | $15,634 | 10,659 mi. | Waldorf, MD | (42 mi. from 30605)
-11. 2024 Mazda MAZDA3 2.5 S Select Sport | $17,519 | 57,982 mi. | Bogart, GA | (41 mi. from 30605)
-12. 2024 Mazda MAZDA3 2.5 S Select Sport | $18,742 | 49,431 mi. | Lilburn, GA | (36 mi. from 30605)
-13. 2025 Mazda Mazda3 Select Sport | $18,500 | 61,173 mi. | Warner Robins, GA | (163 mi. from 30605)
-14. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,398 | 57,072 mi. | Suitland, MD | (297 mi. from 30605)
-15. 2026 Mazda MAZDA3 2.5 S Preferred Hatchback | $19,397 | 3,961 mi. | Murfreesboro, TN | (124 mi. from 30605)
-16. 2022 Mazda MAZDA3 Preferred Sedan | $18,426 | 65,840 mi. | Tampa, FL | (497 mi. from 30605)
-17. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $18,868 | 47,312 mi. | Spartanburg, SC | (500 mi. from 30605)
-18. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,499 | 42,753 mi. | Redwood City, CA | 
+7. 2025 Mazda Mazda3 2.5 S Select Sport | $19,691 | 46,438 mi. | Irmo, SC | (395 mi. from 30605)
+8. 2024 Mazda MAZDA3 2.5 S Select Sport Hatchback | $19,664 | 65,128 mi. | Macon, GA | (163 mi. from 30605)
+9. 2024 Mazda MAZDA3 2.5 S Preferred Sedan | $19,440 | 57,312 mi. | Mobile, AL | (419 mi. from 30605)
+10. 2021 MAZDA MAZDA3 Select | $19,590 | 49,879 mi. | Fort Worth, TX | 
+11. 2023 Mazda Mazda3 FWD w/Preferred Package | $344 | 73,789 mi. | San Rafael, CA | 
